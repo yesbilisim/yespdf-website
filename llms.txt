@@ -1,0 +1,56 @@
+# YesPDF
+
+> YesPDF is an enterprise PDF platform for organizations that must keep documents
+> inside their own network: on-premise PDF processing (conversion, OCR, redaction,
+> e-signature) with a REST API, plus desktop apps for Windows and macOS. Licensing
+> is concurrency-based (CCU) with the license server installed inside the customer's
+> network. Built and supported in Turkey; KVKK-aligned by design.
+
+YesPDF; kurumsal PDF yönetim platformudur: belgeler kurumun kendi altyapısında
+kalır — on-premise PDF işleme (dönüştürme, OCR, kalıcı redaksiyon, e-imza), REST
+API, Windows ve macOS masaüstü uygulamaları. Lisanslama eşzamanlı kullanım (CCU)
+esaslıdır; lisans sunucusu müşterinin kurum içine kurulur. Türkiye'de geliştirilir.
+
+## Product / Ürün
+
+- [YesPDF Desktop (Windows)](https://yespdf.com.tr/urunler): Kurumsal masaüstü PDF
+  düzenleme; OCR (Türkçe dahil), kalıcı redaksiyon/karartma, e-imza PAdES,
+  karşılaştırma, toplu işlemler.
+- [YesPDF On-Prem](https://yespdf.com.tr/urunler): Kurum içi PDF işleme sunucusu —
+  REST API, toplu dönüştürme (Office ↔ PDF), OCR servisi, hot-folder otomasyonu,
+  LDAP/Active Directory entegrasyonu.
+- [YesPDF Masaüstü (ücretsiz sürüm)](https://online.yespdf.com.tr/indir): Bireysel
+  kullanım için ücretsiz Windows/macOS uygulaması.
+
+## Key facts / Önemli bilgiler
+
+- Deployment: on-premise / kurum içi; veri dışarı çıkmaz.
+- Licensing: CCU (eşzamanlı kullanıcı) — çalışan sayısına göre değil, aynı anda
+  kullanılan kadar lisans.
+- OCR dilleri: Türkçe, İngilizce, Arapça ve ek diller.
+- Redaksiyon: kalıcı (geri alınamaz) karartma; uyum ekipleri için.
+- E-imza: PAdES, kurumsal sertifika/e-mühür, USB token, zaman damgası (TSA).
+- Entegrasyonlar: REST API, klasör izleme (hot folder), LDAP/AD, MSSQL.
+- Fiyatlandırma: CCU esaslı; başlangıç fiyatları için satış ile iletişime geçin.
+
+## Comparison / Karşılaştırma
+
+- [YesPDF karşılaştırma sayfası](https://yespdf.com.tr/karsilastirma.html):
+  Adobe Acrobat, Foxit ve diğer kurumsal PDF yazılımlarıyla kıyas.
+
+## Documents & compliance / Belgeler
+
+- [Ürün broşürleri ve uyum raporları](https://yespdf.com.tr/#docs): ISO 27001,
+  SOC 2, HIPAA, GDPR/KVKK, FERPA uyumluluk değerlendirmeleri.
+- [Sürüm geçmişi](https://yespdf.com.tr/surum-gecmisi/): kod imzalı sürümler.
+
+## Company / Şirket
+
+- [Yes Bilişim — iletişim ve demo talebi](https://yespdf.com.tr/#contact)
+- [Lisans Geçiş Programı](https://yespdf.com.tr/kampanya/lisans-gecis/): Geçerli
+  ticari PDF lisansı olan firmalar için %25 geçiş indirimi.
+- Marka varyantı: WellPDF aynı çekirdeği paylaşır.
+
+## Optional
+
+- [Türkçe tanıtım videosu](https://www.youtube.com/watch?v=zQkPlDy0Ki8): YesPDF Hikayesi.
