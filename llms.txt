@@ -36,7 +36,16 @@ esaslıdır; lisans sunucusu müşterinin kurum içine kurulur. Türkiye'de geli
 ## Comparison / Karşılaştırma
 
 - [YesPDF karşılaştırma sayfası](https://yespdf.com.tr/karsilastirma.html):
-  Adobe Acrobat, Foxit ve diğer kurumsal PDF yazılımlarıyla kıyas.
+  Adobe Acrobat, ABBYY ve YesPDF üçlü dürüst kıyas.
+- [Adobe Acrobat alternatifi](https://yespdf.com.tr/karsilastirma/adobe-acrobat-alternatifi.html) /
+  [English](https://yespdf.com.tr/karsilastirma/adobe-acrobat-alternative.html):
+  on-premise geçiş, CCU lisanslama, Türkçe destek.
+- [ABBYY FineReader alternatifi](https://yespdf.com.tr/karsilastirma/abbyy-finereader-alternatifi.html) /
+  [English](https://yespdf.com.tr/karsilastirma/abbyy-finereader-alternative.html):
+  OCR sonrası hat, toplu kurum içi işleme, redaksiyon ve imza.
+- [Foxit alternatifi](https://yespdf.com.tr/karsilastirma/foxit-alternatifi.html) /
+  [English](https://yespdf.com.tr/karsilastirma/foxit-alternative.html):
+  kurum içi lisans sunucusu, Türk e-imza ekosistemi, tek partner.
 
 ## Documents & compliance / Belgeler
 

@@ -895,4 +895,12 @@
 
   <!-- Kampanya -->
   <url><loc>https://yespdf.com.tr/kampanya/lisans-gecis/</loc><lastmod>2026-11-11</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <!-- Karsilastirma (derin sayfalar) -->
+  <url><loc>https://yespdf.com.tr/karsilastirma/adobe-acrobat-alternatifi.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://yespdf.com.tr/karsilastirma/adobe-acrobat-alternative.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://yespdf.com.tr/karsilastirma/abbyy-finereader-alternatifi.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://yespdf.com.tr/karsilastirma/abbyy-finereader-alternative.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://yespdf.com.tr/karsilastirma/foxit-alternatifi.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://yespdf.com.tr/karsilastirma/foxit-alternative.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+
 </urlset>
