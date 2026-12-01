@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>On-Premise PDF REST API — YesPDF | Convert, OCR, Redact, Sign</title>
+<meta name="description" content="A PDF REST API running on your own server: Office↔PDF conversion, OCR, permanent redaction and e-signature endpoints. No cloud connection; data never leaves.">
+<link rel="canonical" href="https://yespdf.com.tr/cozumler/on-premise-pdf-api-en.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="On-Premise PDF REST API — YesPDF | Convert, OCR, Redact, Sign">
+<meta property="og:description" content="A PDF REST API running on your own server: Office↔PDF conversion, OCR, permanent redaction and e-signature endpoints. No cloud connection; data never leaves.">
+<meta property="og:url" content="https://yespdf.com.tr/cozumler/on-premise-pdf-api-en.html">
+<meta property="og:image" content="https://yespdf.com.tr/img/og-image.png">
+<link rel="icon" type="image/x-icon" href="/img/favicon.ico">
+<link rel="icon" type="image/svg+xml" href="/img/favicon.svg">
+<link rel="icon" type="image/png" href="/img/favicon.png">
+<link rel="apple-touch-icon" href="/img/favicon.png">
+<meta name="theme-color" content="#0C2B4C">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Does it need an internet connection?", "acceptedAnswer": {"@type": "Answer", "text": "No. Server, licensing and processing stay inside your network; no outbound connection required."}}, {"@type": "Question", "name": "Which operations are exposed via API?", "acceptedAnswer": {"@type": "Answer", "text": "Core operations — conversion (Office ↔ PDF, images), searchable OCR, permanent redaction, merge/split, PAdES e-signature and comparison — are available via REST calls."}}, {"@type": "Question", "name": "Can we use it with RPA?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. A command-line interface is also available; robot processes can work through REST or CLI."}}, {"@type": "Question", "name": "How does licensing work?", "acceptedAnswer": {"@type": "Answer", "text": "CCU (concurrent use): license what runs at the same time; user definitions are unlimited."}}]}
+</script>
+<style>
+  :root{--lacivert:#0C2B4C;--yesil:#276113;--zemin:#F5F8FC;--kart:#fff;--metin:#14263b;--soluk:#5b6b7e;--cizgi:#d9e2ee}
+  *{box-sizing:border-box}html{scroll-behavior:smooth}
+  body{margin:0;font-family:"Segoe UI",Inter,system-ui,Arial,sans-serif;color:var(--metin);background:var(--zemin);line-height:1.55}
+  .sar{max-width:1080px;margin:0 auto;padding:0 20px}
+  header{background:#fff;border-bottom:1px solid var(--cizgi)}
+  header .sar{display:flex;align-items:center;justify-content:space-between;padding:14px 20px}
+  header a.marka{font-weight:800;font-size:1.25rem;color:var(--lacivert);text-decoration:none}
+  header a.marka span{color:var(--yesil)}
+  .btn{display:inline-block;background:var(--yesil);color:#fff;text-decoration:none;font-weight:700;padding:13px 24px;border-radius:10px;font-size:1rem}
+  .btn:hover{background:#1f4d0f}
+  .btn.ikincil{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.6)}
+  .btn.ikincil:hover{background:#fff;color:var(--lacivert)}
+  .hero{background:linear-gradient(135deg,var(--lacivert) 0%,#12406f 100%);color:#fff;padding:56px 0 60px}
+  .hero .etiket{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);padding:5px 14px;border-radius:999px;font-size:.82rem;letter-spacing:.06em;text-transform:uppercase}
+  .hero h1{font-size:clamp(1.7rem,4vw,2.6rem);line-height:1.15;margin:16px 0 14px;font-weight:800}
+  .hero .ozet{font-size:1.08rem;opacity:.94;max-width:64ch}
+  .hero .eylem{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+  section{padding:52px 0 8px}
+  h2{font-size:clamp(1.4rem,3vw,1.9rem);color:var(--lacivert);margin:0 0 14px}
+  .adim3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .adim{background:var(--kart);border:1px solid var(--cizgi);border-radius:14px;padding:20px}
+  .adim .no{width:36px;height:36px;border-radius:50%;background:var(--lacivert);color:#fff;display:grid;place-items:center;font-weight:700;margin-bottom:10px}
+  .adim h3{margin:0 0 6px;color:var(--lacivert);font-size:1.03rem}
+  .adim p{margin:0;color:var(--soluk);font-size:.94rem}
+  ul.tik{list-style:none;padding:0;margin:0}
+  ul.tik li{padding-left:30px;position:relative;margin:12px 0;background:var(--kart);border:1px solid var(--cizgi);border-radius:12px;padding:14px 16px 14px 46px}
+  ul.tik li::before{content:"";position:absolute;left:16px;top:20px;width:16px;height:16px;border-radius:50%;background:var(--yesil)}
+  ul.tik li::after{content:"";position:absolute;left:21px;top:23px;width:4px;height:8px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg)}
+  details{background:var(--kart);border:1px solid var(--cizgi);border-radius:12px;padding:13px 18px;margin:10px 0}
+  summary{cursor:pointer;font-weight:600;color:var(--lacivert)}
+  details p{margin:10px 0 0;color:var(--soluk)}
+  .diger{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px}
+  .diger a{background:#fff;border:1.5px solid var(--lacivert);color:var(--lacivert);border-radius:999px;padding:7px 16px;text-decoration:none;font-weight:600;font-size:.9rem}
+  .diger a:hover{background:var(--lacivert);color:#fff}
+  .not{color:var(--soluk);font-size:.85rem;margin-top:14px}
+  footer{color:var(--soluk);font-size:.86rem;padding:26px 0 44px}
+  footer a{color:var(--lacivert);font-weight:600;text-decoration:none}
+  @media(max-width:800px){.adim3{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="sar">
+  <a class="marka" href="https://yespdf.com.tr/">Yes<span>PDF</span></a>
+  <a class="btn" href="https://yespdf.com.tr/#contact">Request a demo</a>
+</div></header>
+<main>
+<section class="hero"><div class="sar">
+  <span class="etiket">Solution</span>
+  <h1>An on-premise PDF REST API</h1>
+  <p class="ozet">Add PDF capability to your enterprise applications, RPA robots and workflows — on your own server. Conversion, OCR, redaction and signing via REST calls; the document never leaves your network at any stage.</p>
+  <div class="eylem">
+    <a class="btn" href="https://yespdf.com.tr/#contact">Request a demo</a>
+    <a class="btn ikincil" href="https://yespdf.com.tr/kampanya/lisans-gecis/">Switch program — 25% off</a>
+  </div>
+</div></section>
+<section><div class="sar">
+  <h2>How it works</h2>
+  <div class="adim3">
+      <div class="adim"><div class="no">1</div><h3>Deploy</h3><p>Windows server + MSSQL + Active Directory; the license server installs inside your network, no outbound connection.</p></div>
+      <div class="adim"><div class="no">2</div><h3>Integrate</h3><p>REST endpoints for conversion, OCR, redaction, signing; watched folders for no-code automation.</p></div>
+      <div class="adim"><div class="no">3</div><h3>Scale</h3><p>Batch jobs and concurrent-use (CCU) licensing as you grow; named users are unlimited.</p></div>
+  </div>
+</div></section>
+<section><div class="sar">
+  <h2>Highlights</h2>
+  <ul class="tik">
+      <li><b>REST endpoints.</b> Office ↔ PDF conversion, searchable OCR, permanent redaction, PAdES signing.</li>
+      <li><b>Hot folder automation.</b> Files dropped into a folder flow through defined steps to target folders or email.</li>
+      <li><b>Identity &amp; directory.</b> LDAP / Active Directory integration; role-based access.</li>
+      <li><b>In-house licensing.</b> License server inside your network; CCU model with unlimited named users.</li>
+  </ul>
+</div></section>
+<section><div class="sar">
+  <h2>FAQ</h2>
+    <details><summary>Does it need an internet connection?</summary><p>No. Server, licensing and processing stay inside your network; no outbound connection required.</p></details>
+    <details><summary>Which operations are exposed via API?</summary><p>Core operations — conversion (Office ↔ PDF, images), searchable OCR, permanent redaction, merge/split, PAdES e-signature and comparison — are available via REST calls.</p></details>
+    <details><summary>Can we use it with RPA?</summary><p>Yes. A command-line interface is also available; robot processes can work through REST or CLI.</p></details>
+    <details><summary>How does licensing work?</summary><p>CCU (concurrent use): license what runs at the same time; user definitions are unlimited.</p></details>
+</div></section>
+<section><div class="sar">
+  <h2>Related solutions</h2>
+  <div class="diger">
+    <a href="https://yespdf.com.tr/cozumler/permanent-redaction.html">Permanent redaction: black it out, for good</a>
+    <a href="https://yespdf.com.tr/cozumler/batch-ocr.html">Batch OCR: make your scanned archive searchable</a>
+  </div>
+  <p class="not">This page summarizes product capabilities; details may vary by edition.</p>
+</div></section>
+</main>
+<footer><div class="sar">
+  <div>© YesPDF · <a href="https://yespdf.com.tr/">yespdf.com.tr</a></div>
+  <div>Back to main site</div>
+</div></footer>
+</body></html>

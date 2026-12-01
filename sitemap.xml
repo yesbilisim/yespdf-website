@@ -903,4 +903,12 @@
   <url><loc>https://yespdf.com.tr/karsilastirma/foxit-alternatifi.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://yespdf.com.tr/karsilastirma/foxit-alternative.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 
+  <!-- Cozum sayfalari -->
+  <url><loc>https://yespdf.com.tr/cozumler/kalici-redaksiyon.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://yespdf.com.tr/cozumler/permanent-redaction.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://yespdf.com.tr/cozumler/on-premise-pdf-api.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://yespdf.com.tr/cozumler/on-premise-pdf-api-en.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://yespdf.com.tr/cozumler/toplu-ocr.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://yespdf.com.tr/cozumler/batch-ocr.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+
 </urlset>

@@ -47,6 +47,15 @@ esaslıdır; lisans sunucusu müşterinin kurum içine kurulur. Türkiye'de geli
   [English](https://yespdf.com.tr/karsilastirma/foxit-alternative.html):
   kurum içi lisans sunucusu, Türk e-imza ekosistemi, tek partner.
 
+## Solutions / Çözümler
+
+- [Kalıcı redaksiyon](https://yespdf.com.tr/cozumler/kalici-redaksiyon.html) / [English](https://yespdf.com.tr/cozumler/permanent-redaction.html):
+  geri alınamaz karartma — görüntü + metin + üstveri, kurum içinde.
+- [On-premise PDF REST API](https://yespdf.com.tr/cozumler/on-premise-pdf-api.html) / [English](https://yespdf.com.tr/cozumler/on-premise-pdf-api-en.html):
+  kurum içi REST uçları + hot folder; bulut bağlantısı yok.
+- [Toplu OCR](https://yespdf.com.tr/cozumler/toplu-ocr.html) / [English](https://yespdf.com.tr/cozumler/batch-ocr.html):
+  Türkçe kalibre, otomatik yön algılama, 100+ sayfa koruması.
+
 ## Documents & compliance / Belgeler
 
 - [Ürün broşürleri ve uyum raporları](https://yespdf.com.tr/#docs): ISO 27001,
